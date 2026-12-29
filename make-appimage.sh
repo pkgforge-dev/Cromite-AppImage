@@ -21,7 +21,10 @@ quick-sharun \
 	./AppDir/bin/chrome*          \
 	./AppDir/bin/libqt6_shim.so*  \
 	/usr/lib/libQt6Widgets.so*    \
-	/usr/lib/libnss*              \
+	/usr/lib/libnss3.so*          \
+	/usr/lib/libnssckbi.so*       \
+	/usr/lib/libnsssysinit.so*    \
+	/usr/lib/libnssutil3.so*      \
 	/usr/lib/libsoftokn3.so       \
 	/usr/lib/libfreeblpriv3.so    \
 	/usr/lib/libcloudproviders*   \
